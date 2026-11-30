@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rayk-design.github.io/burakaydogmus/sitemap.xml
