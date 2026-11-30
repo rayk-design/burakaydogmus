@@ -13,7 +13,7 @@ Sadece HTML, CSS ve JavaScript — kurulum veya derleme gerekmez.
 
 | Yer tutucu | Ne yazılacak |
 |---|---|
-| `0 (5XX) XXX XX XX` | Görünen telefon numarası |
+| (tamam) 0 (532) 353 31 79 | Telefon ve WhatsApp eklendi |
 | `+905XXXXXXXXX` | Arama linki için numara (tel:) |
 | `905XXXXXXXXX` | WhatsApp numarası (başında + olmadan) |
 | `SİNAN USTA OTO LASTİK & DEMİR DOĞRAMA` / `Sinan Usta` | İşletme adı |

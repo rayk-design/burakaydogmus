@@ -347,9 +347,9 @@
     var statusEl = doc.getElementById('formStatus');
     function getWaNumber() {
       var a = doc.querySelector('a[href^="https://wa.me/"]');
-      if (!a) return '905XXXXXXXXX';
+      if (!a) return '905323533179';
       var m = a.getAttribute('href').replace('https://wa.me/', '').split(/[?#/]/)[0];
-      return m || '905XXXXXXXXX';
+      return m || '905323533179';
     }
     function rowOf(field) {
       return field ? field.closest('.form-row') : null;
