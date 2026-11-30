@@ -454,3 +454,16 @@
     init();
   }
 })();
+
+/* Shop photo carousel arrows */
+(function () {
+  var track = document.getElementById('shopPhotos');
+  if (!track) return;
+  document.querySelectorAll('.shop-nav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = track.querySelector('.shop-photo');
+      var step = item ? item.getBoundingClientRect().width + 12 : track.clientWidth * 0.8;
+      track.scrollBy({ left: step * Number(btn.dataset.dir), behavior: 'smooth' });
+    });
+  });
+})();

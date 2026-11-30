@@ -1655,29 +1655,40 @@ body.nav-open { overflow: hidden; }
   .nav-link { padding: .5rem .45rem; font-size: .85rem; }
 }
 
-/* ---------- Dükkânımızdan (real shop photos) ---------- */
-.shop-photos-wrap { margin-top: 3.5rem; }
+/* ---------- Dükkânımızdan (horizontal photo carousel) ---------- */
+.shop-photos-wrap { margin-top: 3rem; }
+.shop-photos-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
 .shop-photos-title {
   font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em;
-  font-size: 1.4rem; margin: 0 0 1.25rem; color: var(--c-text);
+  font-size: 1.3rem; margin: 0; color: var(--c-text);
 }
-.shop-photos { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.shop-photos-nav { display: none; gap: .5rem; }
+.shop-nav-btn {
+  width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--c-line);
+  background: var(--c-surface-2); color: var(--c-text); font-size: 1.6rem; line-height: 1;
+  cursor: pointer; transition: background .2s, color .2s;
+}
+.shop-nav-btn:hover { background: var(--c-accent); color: #111; }
+.shop-photos {
+  display: flex; gap: .75rem; overflow-x: auto; scroll-snap-type: x mandatory;
+  scroll-behavior: smooth; padding-bottom: .5rem; -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin; scrollbar-color: var(--c-line) transparent;
+}
 .shop-photo {
-  margin: 0; position: relative; overflow: hidden; border-radius: var(--radius);
-  border: 1px solid var(--c-line); background: var(--c-surface); aspect-ratio: 3 / 4;
+  flex: 0 0 62%; height: 220px; margin: 0; position: relative; overflow: hidden;
+  border-radius: var(--radius); border: 1px solid var(--c-line); background: var(--c-surface);
+  scroll-snap-align: start;
 }
-.shop-photo--main { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
-.shop-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
-.shop-photo:hover img { transform: scale(1.04); }
+.shop-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; display: block; }
+.shop-photo:first-child img { object-position: center 18%; }
 .shop-photo figcaption {
-  position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem .9rem .75rem;
-  font-size: .85rem; font-weight: 600; color: #fff;
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 1.75rem .8rem .6rem;
+  font-size: .8rem; font-weight: 600; color: #fff;
   background: linear-gradient(transparent, rgba(0,0,0,.8));
 }
+@media (min-width: 640px) { .shop-photo { flex-basis: 38%; height: 240px; } }
 @media (min-width: 960px) {
-  .shop-photos { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: repeat(2, 260px); gap: 1rem; }
-  .shop-photo, .shop-photo--main { aspect-ratio: auto; }
-  .shop-photo--main { grid-column: 1; grid-row: 1 / span 2; }
+  .shop-photos-nav { display: flex; }
+  .shop-photo { flex-basis: calc((100% - 2.25rem) / 4); height: 250px; }
 }
-@media (prefers-reduced-motion: reduce) { .shop-photo img { transition: none; } }
-.shop-photo--main img { object-position: center 18%; }
+@media (prefers-reduced-motion: reduce) { .shop-photos { scroll-behavior: auto; } }
