@@ -1,4 +1,4 @@
-/* Çetinkaya Usta — site script (vanilla JS, no libraries) */
+/* Sinan Usta — site script (vanilla JS, no libraries) */
 (function () {
   'use strict';
 

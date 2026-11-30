@@ -1,4 +1,4 @@
-# Çetinkaya Usta — Oto Lastik & Demir Doğrama
+# Sinan Usta — Oto Lastik & Demir Doğrama (Çetinkaya, Kangal / Sivas)
 
 Sivas / Kangal, Çetinkaya'daki oto lastik tamiri ve demir doğrama işletmesinin tanıtım sitesi.
 Sadece HTML, CSS ve JavaScript — kurulum veya derleme gerekmez.
@@ -16,7 +16,7 @@ Sadece HTML, CSS ve JavaScript — kurulum veya derleme gerekmez.
 | `0 (5XX) XXX XX XX` | Görünen telefon numarası |
 | `+905XXXXXXXXX` | Arama linki için numara (tel:) |
 | `905XXXXXXXXX` | WhatsApp numarası (başında + olmadan) |
-| `ÇETİNKAYA OTO LASTİK & DEMİR DOĞRAMA` / `Çetinkaya Usta` | İşletme adı |
+| `SİNAN USTA OTO LASTİK & DEMİR DOĞRAMA` / `Sinan Usta` | İşletme adı |
 | `Çetinkaya, Kangal / Sivas` | Açık adres |
 
 Müşteri yorumları ve "15+ yıl" gibi rakamlar örnektir; gerçekleriyle değiştirilmelidir.
