@@ -22,4 +22,4 @@ Sadece HTML, CSS ve JavaScript — kurulum veya derleme gerekmez.
 Müşteri yorumları ve "15+ yıl" gibi rakamlar örnektir; gerçekleriyle değiştirilmelidir.
 
 ## Yayın
-GitHub Pages: Settings → Pages → Branch: `main` / root.
+Canlı adres: https://sinanusta.online (GitHub Pages, alan adı isimtescil.net)
