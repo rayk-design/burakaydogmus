@@ -1654,3 +1654,30 @@ body.nav-open { overflow: hidden; }
   .header-call { font-size: 0; gap: 0; padding: .7rem; }
   .nav-link { padding: .5rem .45rem; font-size: .85rem; }
 }
+
+/* ---------- Dükkânımızdan (real shop photos) ---------- */
+.shop-photos-wrap { margin-top: 3.5rem; }
+.shop-photos-title {
+  font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .04em;
+  font-size: 1.4rem; margin: 0 0 1.25rem; color: var(--c-text);
+}
+.shop-photos { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
+.shop-photo {
+  margin: 0; position: relative; overflow: hidden; border-radius: var(--radius);
+  border: 1px solid var(--c-line); background: var(--c-surface); aspect-ratio: 3 / 4;
+}
+.shop-photo--main { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+.shop-photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
+.shop-photo:hover img { transform: scale(1.04); }
+.shop-photo figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 2rem .9rem .75rem;
+  font-size: .85rem; font-weight: 600; color: #fff;
+  background: linear-gradient(transparent, rgba(0,0,0,.8));
+}
+@media (min-width: 960px) {
+  .shop-photos { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: repeat(2, 260px); gap: 1rem; }
+  .shop-photo, .shop-photo--main { aspect-ratio: auto; }
+  .shop-photo--main { grid-column: 1; grid-row: 1 / span 2; }
+}
+@media (prefers-reduced-motion: reduce) { .shop-photo img { transition: none; } }
+.shop-photo--main img { object-position: center 18%; }
